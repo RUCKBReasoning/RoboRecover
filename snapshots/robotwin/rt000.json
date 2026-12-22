@@ -1,0 +1,16 @@
+{
+  "index": 0,
+  "id": "a2ff8b51a8fe_move_can_pot_demo_clean_seed100039_ep36_step23_20260616_201809",
+  "task": "move_can_pot",
+  "instruction": "Grab the medium sauce can and place it near the gray kitchenpot with rounded edges",
+  "seed": 100039,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 24,
+  "expected": 24,
+  "done": false,
+  "objects": [
+    "105_sauce-can"
+  ]
+}

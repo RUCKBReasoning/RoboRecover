@@ -1,0 +1,16 @@
+{
+  "index": 156,
+  "id": "17780081128f_beat_block_hammer_demo_clean_seed100060_ep45_step155_20260616_172514",
+  "task": "beat_block_hammer",
+  "instruction": "Grab the hammer with black handle and strike the block",
+  "seed": 100060,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Place",
+  "steps": 156,
+  "expected": 156,
+  "done": false,
+  "objects": [
+    "020_hammer"
+  ]
+}

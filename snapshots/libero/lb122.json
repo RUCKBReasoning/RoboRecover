@@ -1,0 +1,9 @@
+{
+  "index": 122,
+  "id": "60f3876eebce_rollout_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_failure_ep43_step121_20260428_110459",
+  "task": "put the yellow and white mug in the microwave and close it",
+  "error": "Wrong Pose",
+  "steps": 122,
+  "expected": 122,
+  "done": false
+}

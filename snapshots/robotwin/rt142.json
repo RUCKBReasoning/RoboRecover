@@ -1,0 +1,14 @@
+{
+  "index": 142,
+  "id": "abfd9d142f51_click_alarmclock_demo_clean_seed100051_ep43_step100_20260705_183912",
+  "task": "click_alarmclock",
+  "instruction": "Click the central top button on the blue alarm clock.",
+  "seed": 100051,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Move",
+  "steps": 101,
+  "expected": 101,
+  "done": false,
+  "objects": []
+}

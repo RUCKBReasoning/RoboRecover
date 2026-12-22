@@ -1,0 +1,14 @@
+{
+  "index": 140,
+  "id": "6f6241781ec6_click_alarmclock_demo_clean_seed100038_ep32_step87_20260705_183900",
+  "task": "click_alarmclock",
+  "instruction": "Click the top button of the alarm-clock with large numbers",
+  "seed": 100038,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Move",
+  "steps": 88,
+  "expected": 88,
+  "done": false,
+  "objects": []
+}

@@ -1,0 +1,9 @@
+{
+  "index": 21,
+  "id": "321f5c8f9f98_rollout_pick_up_the_butter_and_place_it_in_the_basket_failure_ep34_step237_20260423_024611",
+  "task": "pick up the butter and place it in the basket",
+  "error": "Wrong Pose",
+  "steps": 238,
+  "expected": 238,
+  "done": false
+}

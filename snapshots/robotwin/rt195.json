@@ -1,0 +1,18 @@
+{
+  "index": 195,
+  "id": "bfa0c64593b5_place_object_basket_demo_clean_seed2071_ep49_step235_20260706_204158",
+  "task": "place_object_basket",
+  "instruction": "place object basket",
+  "seed": 2071,
+  "mode": "ee",
+  "error": "Scene Change",
+  "stage": "Place",
+  "steps": 236,
+  "expected": 236,
+  "done": false,
+  "objects": [
+    "110_basket",
+    "057_toycar"
+  ],
+  "joint_plan": true
+}

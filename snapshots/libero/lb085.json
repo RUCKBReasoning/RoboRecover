@@ -1,0 +1,9 @@
+{
+  "index": 85,
+  "id": "3414d45a896d_rollout_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_failure_ep7_step162_20260427_102827",
+  "task": "pick up the black bowl next to the plate and place it on the plate",
+  "error": "Scene Change",
+  "steps": 163,
+  "expected": 163,
+  "done": false
+}

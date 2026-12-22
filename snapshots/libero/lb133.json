@@ -1,0 +1,9 @@
+{
+  "index": 133,
+  "id": "282b5a9104eb_rollout_put_the_cream_cheese_in_the_bowl_failure_ep1_step111_20260426_104729",
+  "task": "put the cream cheese in the bowl",
+  "error": "Wrong Pose",
+  "steps": 112,
+  "expected": 112,
+  "done": false
+}

@@ -1,0 +1,9 @@
+{
+  "index": 141,
+  "id": "6f93ef7a2bc2_rollout_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_failure_ep42_step152_20260428_075807",
+  "task": "put both the cream cheese box and the butter in the basket",
+  "error": "Wrong Pose",
+  "steps": 153,
+  "expected": 153,
+  "done": false
+}

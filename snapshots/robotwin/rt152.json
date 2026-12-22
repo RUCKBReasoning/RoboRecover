@@ -1,0 +1,18 @@
+{
+  "index": 152,
+  "id": "52a3dc5c09c0_pick_diverse_bottles_demo_clean_seed2091_ep32_step111_20260706_195810",
+  "task": "pick_diverse_bottles",
+  "instruction": "pick diverse bottles",
+  "seed": 2091,
+  "mode": "ee",
+  "error": "Wrong Pose",
+  "stage": "Move",
+  "steps": 112,
+  "expected": 112,
+  "done": false,
+  "objects": [
+    "001_bottle",
+    "001_bottle"
+  ],
+  "joint_plan": true
+}

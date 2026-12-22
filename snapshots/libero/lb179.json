@@ -1,0 +1,9 @@
+{
+  "index": 179,
+  "id": "d2437854cd52_rollout_pick_up_the_cream_cheese_and_place_it_in_the_basket_failure_ep36_step152_20260427_123231",
+  "task": "pick up the cream cheese and place it in the basket",
+  "error": "Stage Rollback",
+  "steps": 153,
+  "expected": 153,
+  "done": false
+}

@@ -1,0 +1,14 @@
+{
+  "index": 35,
+  "id": "448d836dde5e_click_bell_demo_clean_seed100038_ep38_step260_20260616_183722",
+  "task": "click_bell",
+  "instruction": "Find the lightweight bell with smooth surface and click its top center.",
+  "seed": 100038,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 261,
+  "expected": 261,
+  "done": false,
+  "objects": []
+}

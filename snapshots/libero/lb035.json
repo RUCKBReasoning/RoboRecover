@@ -1,0 +1,9 @@
+{
+  "index": 35,
+  "id": "8eabf2d12a64_libero_goal_turn_on_the_stove_20260421_205837",
+  "task": "turn on the stove",
+  "error": "Wrong Pose",
+  "steps": 208,
+  "expected": 208,
+  "done": false
+}

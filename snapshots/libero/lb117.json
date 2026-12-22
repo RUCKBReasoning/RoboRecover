@@ -1,0 +1,9 @@
+{
+  "index": 117,
+  "id": "a0b25001608d_rollout_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure_ep8_step155_20260425_152200",
+  "task": "put the black bowl in the bottom drawer of the cabinet and close it",
+  "error": "Wrong Pose",
+  "steps": 156,
+  "expected": 156,
+  "done": false
+}

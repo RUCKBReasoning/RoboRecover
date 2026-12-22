@@ -1,0 +1,9 @@
+{
+  "index": 51,
+  "id": "07ffef8abe06_rollout_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_failure_ep40_step31_20260428_075204",
+  "task": "put both the alphabet soup and the tomato sauce in the basket",
+  "error": "Wrong Target",
+  "steps": 32,
+  "expected": 32,
+  "done": false
+}

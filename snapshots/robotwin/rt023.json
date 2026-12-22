@@ -1,0 +1,17 @@
+{
+  "index": 23,
+  "id": "79d8d20e6f30_pick_diverse_bottles_demo_clean_seed1_ep0_step21_20260706_171021",
+  "task": "pick_diverse_bottles",
+  "instruction": "Pick up both the bottle with green label and white lid and the bottle with curved neck design together.",
+  "seed": 1,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 22,
+  "expected": 22,
+  "done": false,
+  "objects": [
+    "001_bottle",
+    "001_bottle"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "index": 189,
+  "id": "c93eece007e0_scan_object_demo_clean_seed100031_ep4_step143_20260711_120201",
+  "task": "scan_object",
+  "instruction": "Pick up the scanner with black tip, then pick the light beige cube, and scan the light beige cube using the scanner with black tip.",
+  "seed": 100031,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Place",
+  "steps": 144,
+  "expected": 144,
+  "done": false,
+  "objects": [
+    "024_scanner",
+    "112_tea-box"
+  ]
+}

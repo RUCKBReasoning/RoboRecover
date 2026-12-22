@@ -1,0 +1,18 @@
+{
+  "index": 12,
+  "id": "b008582ec9a6_place_a2b_left_demo_clean_seed2022_ep17_step27_20260701_135512",
+  "task": "place_a2b_left",
+  "instruction": "Use the left arm to put the cube tea box with shiny embossed patterns left of the medium irregular woodenblock.",
+  "seed": 2022,
+  "mode": "ee",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 28,
+  "expected": 28,
+  "done": false,
+  "objects": [
+    "112_tea-box",
+    "086_woodenblock"
+  ],
+  "joint_plan": true
+}

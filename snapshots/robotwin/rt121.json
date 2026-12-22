@@ -1,0 +1,14 @@
+{
+  "index": 121,
+  "id": "785a21701b44_open_microwave_demo_clean_seed100025_ep21_step110_20260630_161622",
+  "task": "open_microwave",
+  "instruction": "Grab the dark gray microwave's handle and pull to open it.",
+  "seed": 100025,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Move",
+  "steps": 111,
+  "expected": 111,
+  "done": false,
+  "objects": []
+}

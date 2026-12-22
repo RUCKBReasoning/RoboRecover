@@ -1,0 +1,9 @@
+{
+  "index": 41,
+  "id": "61acf14925a2_rollout_put_the_bowl_on_the_stove_success_ep27_step101_20260426_101311",
+  "task": "put the bowl on the stove",
+  "error": "Wrong Pose",
+  "steps": 102,
+  "expected": 102,
+  "done": false
+}

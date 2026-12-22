@@ -1,0 +1,9 @@
+{
+  "index": 1,
+  "id": "ad72b6e518c4_libero_object_pick_the_cream_cheese_and_place_it_in_the_basket_20260421_192624",
+  "task": "pick up the cream cheese and place it in the basket",
+  "error": "Wrong Pose",
+  "steps": 248,
+  "expected": 248,
+  "done": false
+}

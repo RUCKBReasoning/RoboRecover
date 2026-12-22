@@ -1,0 +1,9 @@
+{
+  "index": 102,
+  "id": "4c0a8e401a25_libero_goal_push_the_plate_to_the_front_of_the_stove_20260506_170355",
+  "task": "push the plate to the front of the stove",
+  "error": "Wrong Pose",
+  "steps": 206,
+  "expected": 206,
+  "done": false
+}

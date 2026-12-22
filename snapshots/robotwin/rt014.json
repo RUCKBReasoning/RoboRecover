@@ -1,0 +1,17 @@
+{
+  "index": 14,
+  "id": "bfab704ce555_place_object_stand_demo_clean_seed28_ep28_step42_20260701_011943",
+  "task": "place_object_stand",
+  "instruction": "Place the small rounded plastic mouse onto the rectangular base displaystand with the right arm",
+  "seed": 28,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 43,
+  "expected": 43,
+  "done": false,
+  "objects": [
+    "047_mouse",
+    "074_displaystand"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "index": 83,
+  "id": "e93e0abd2680_place_phone_stand_demo_clean_seed61_ep44_step80_20260708_023328",
+  "task": "place_phone_stand",
+  "instruction": "Set the smartphone with black display on the brown angled plastic phonestand.",
+  "seed": 61,
+  "mode": "qpos",
+  "error": "Stage Rollback",
+  "stage": "Approach",
+  "steps": 81,
+  "expected": 81,
+  "done": false,
+  "objects": [
+    "077_phone"
+  ]
+}

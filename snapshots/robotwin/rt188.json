@@ -1,0 +1,18 @@
+{
+  "index": 188,
+  "id": "14c9af89b4c7_stack_bowls_three_demo_clean_seed100034_ep21_step245_20260711_132413",
+  "task": "stack_bowls_three",
+  "instruction": "Stack the smooth bowl with glossy finish by placing smallest on top.",
+  "seed": 100034,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Place",
+  "steps": 246,
+  "expected": 246,
+  "done": false,
+  "objects": [
+    "002_bowl",
+    "002_bowl",
+    "002_bowl"
+  ]
+}

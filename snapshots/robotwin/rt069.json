@@ -1,0 +1,17 @@
+{
+  "index": 69,
+  "id": "4de2c5513208_pick_dual_bottles_demo_clean_seed100007_ep7_step23_20260617_154540",
+  "task": "pick_dual_bottles",
+  "instruction": "Use one arm to grab the plastic soda bottle, the other for the green plastic bottle with ridged bottom.",
+  "seed": 100007,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 24,
+  "expected": 24,
+  "done": false,
+  "objects": [
+    "001_bottle",
+    "001_bottle"
+  ]
+}

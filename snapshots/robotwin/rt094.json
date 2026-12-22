@@ -1,0 +1,17 @@
+{
+  "index": 94,
+  "id": "a2986c173f44_place_a2b_left_demo_clean_seed100050_ep41_step83_20260706_170839",
+  "task": "place_a2b_left",
+  "instruction": "Set the white-sided phone on the left side of the rectangular playingcards pack.",
+  "seed": 100050,
+  "mode": "qpos",
+  "error": "Stage Rollback",
+  "stage": "Approach",
+  "steps": 84,
+  "expected": 84,
+  "done": false,
+  "objects": [
+    "077_phone",
+    "081_playingcards"
+  ]
+}

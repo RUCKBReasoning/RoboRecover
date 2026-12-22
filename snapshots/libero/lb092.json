@@ -1,0 +1,9 @@
+{
+  "index": 92,
+  "id": "eca53730e488_rollout_task2_put_the_wine_bottle_on_top_of_the_cabinet_failure_ep39_step67_20260408_125457",
+  "task": "put the wine bottle on top of the cabinet",
+  "error": "Scene Change",
+  "steps": 68,
+  "expected": 68,
+  "done": false
+}

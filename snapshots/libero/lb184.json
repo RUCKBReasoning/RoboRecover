@@ -1,0 +1,9 @@
+{
+  "index": 184,
+  "id": "9e8cd1e32ff3_rollout_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_failure_ep4_step159_20260425_154428",
+  "task": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+  "error": "Wrong Target",
+  "steps": 160,
+  "expected": 160,
+  "done": false
+}

@@ -1,0 +1,17 @@
+{
+  "index": 9,
+  "id": "1a3844154082_pick_dual_bottles_demo_clean_seed100022_ep21_step29_20260617_154920",
+  "task": "pick_dual_bottles",
+  "instruction": "Pick up the plastic soda bottle and the green plastic bottle with ridged bottom using both arms.",
+  "seed": 100022,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 30,
+  "expected": 30,
+  "done": false,
+  "objects": [
+    "001_bottle",
+    "001_bottle"
+  ]
+}

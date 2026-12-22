@@ -1,0 +1,9 @@
+{
+  "index": 39,
+  "id": "2840132a77ab_rollout_put_the_wine_bottle_on_top_of_the_cabinet_failure_ep22_step52_20260426_155718",
+  "task": "put the wine bottle on top of the cabinet",
+  "error": "Wrong Pose",
+  "steps": 53,
+  "expected": 53,
+  "done": false
+}

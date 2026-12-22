@@ -1,0 +1,16 @@
+{
+  "index": 159,
+  "id": "269c1de6bebd_move_can_pot_demo_clean_seed4_ep4_step97_20260630_184822",
+  "task": "move_can_pot",
+  "instruction": "Grab the sauce can with red lid and move it near the medium kitchenpot",
+  "seed": 4,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Place",
+  "steps": 98,
+  "expected": 98,
+  "done": false,
+  "objects": [
+    "105_sauce-can"
+  ]
+}

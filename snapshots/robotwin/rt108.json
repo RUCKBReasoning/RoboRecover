@@ -1,0 +1,15 @@
+{
+  "index": 108,
+  "id": "0d403e10a4c9_open_microwave_demo_clean_seed2019_ep15_step50_20260708_191857",
+  "task": "open_microwave",
+  "instruction": "open microwave",
+  "seed": 2019,
+  "mode": "ee",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 51,
+  "expected": 51,
+  "done": false,
+  "objects": [],
+  "joint_plan": true
+}

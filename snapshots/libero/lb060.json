@@ -1,0 +1,9 @@
+{
+  "index": 60,
+  "id": "799c99acb8f9_rollout_pick_up_the_salad_dressing_and_place_it_in_the_basket_failure_ep2_step92_20260427_161626",
+  "task": "pick up the salad dressing and place it in the basket",
+  "error": "Wrong Target",
+  "steps": 93,
+  "expected": 93,
+  "done": false
+}

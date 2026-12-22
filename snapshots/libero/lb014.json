@@ -1,0 +1,9 @@
+{
+  "index": 14,
+  "id": "654308ee2b25_rollout_pick_up_the_alphabet_soup_and_place_it_in_the_basket_failure_ep7_step202_20260427_110934",
+  "task": "pick up the alphabet soup and place it in the basket",
+  "error": "Wrong Pose",
+  "steps": 203,
+  "expected": 203,
+  "done": false
+}

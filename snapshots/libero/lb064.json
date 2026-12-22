@@ -1,0 +1,9 @@
+{
+  "index": 64,
+  "id": "fbdb9197bfc3_rollout_push_the_plate_to_the_front_of_the_stove_failure_ep44_step115_20260501_154211",
+  "task": "push the plate to the front of the stove",
+  "error": "Stage Rollback",
+  "steps": 116,
+  "expected": 116,
+  "done": false
+}

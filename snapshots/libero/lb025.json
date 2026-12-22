@@ -1,0 +1,9 @@
+{
+  "index": 25,
+  "id": "c8ff65b71ba7_libero_10_turn_on_the_stove_and_put_the_moka_pot_on_it_20260421_165106",
+  "task": "turn on the stove and put the moka pot on it",
+  "error": "Wrong Pose",
+  "steps": 489,
+  "expected": 489,
+  "done": false
+}

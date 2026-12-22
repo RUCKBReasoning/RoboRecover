@@ -1,0 +1,17 @@
+{
+  "index": 97,
+  "id": "f01c6faa9e8a_move_can_pot_demo_clean_seed2001_ep1_step37_20260701_125843",
+  "task": "move_can_pot",
+  "instruction": "Grab the medium sauce can with white label and place it beside the gray kitchenpot with rounded edges",
+  "seed": 2001,
+  "mode": "ee",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 38,
+  "expected": 38,
+  "done": false,
+  "objects": [
+    "105_sauce-can"
+  ],
+  "joint_plan": true
+}

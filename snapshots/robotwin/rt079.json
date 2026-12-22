@@ -1,0 +1,15 @@
+{
+  "index": 79,
+  "id": "977baeec5f52_open_microwave_demo_clean_seed2025_ep21_step249_20260701_132749",
+  "task": "open_microwave",
+  "instruction": "Grab the medium gray microwave with top vents's handle and pull to open it.",
+  "seed": 2025,
+  "mode": "ee",
+  "error": "Stage Rollback",
+  "stage": "Approach",
+  "steps": 250,
+  "expected": 250,
+  "done": false,
+  "objects": [],
+  "joint_plan": true
+}

@@ -1,0 +1,16 @@
+{
+  "index": 99,
+  "id": "732b18bd23bb_move_can_pot_demo_clean_seed44_ep42_step45_20260706_195545",
+  "task": "move_can_pot",
+  "instruction": "Lift the sauce can with red lid and set it beside the blue kitchenpot",
+  "seed": 44,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 46,
+  "expected": 46,
+  "done": false,
+  "objects": [
+    "105_sauce-can"
+  ]
+}

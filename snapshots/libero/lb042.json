@@ -1,0 +1,9 @@
+{
+  "index": 42,
+  "id": "6727738014a3_rollout_pick_up_the_cream_cheese_and_place_it_in_the_basket_failure_ep27_step121_20260427_120619",
+  "task": "pick up the cream cheese and place it in the basket",
+  "error": "Wrong Pose",
+  "steps": 122,
+  "expected": 122,
+  "done": false
+}

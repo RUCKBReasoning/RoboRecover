@@ -1,0 +1,9 @@
+{
+  "index": 107,
+  "id": "8408b3c506f3_rollout_turn_on_the_stove_failure_ep47_step67_20260426_161321",
+  "task": "turn on the stove",
+  "error": "Wrong Pose",
+  "steps": 68,
+  "expected": 68,
+  "done": false
+}

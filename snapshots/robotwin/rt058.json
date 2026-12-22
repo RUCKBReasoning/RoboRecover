@@ -1,0 +1,17 @@
+{
+  "index": 58,
+  "id": "82c8de367900_place_a2b_right_demo_clean_seed34_ep30_step20_20260708_161218",
+  "task": "place_a2b_right",
+  "instruction": "Put the coffee box with slanted sides to the right of the solid gray rectangular cleaning soap",
+  "seed": 34,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 21,
+  "expected": 21,
+  "done": false,
+  "objects": [
+    "113_coffee-box",
+    "107_soap"
+  ]
+}

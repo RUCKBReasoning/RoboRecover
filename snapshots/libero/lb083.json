@@ -1,0 +1,9 @@
+{
+  "index": 83,
+  "id": "cde42381c2fa_rollout_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_failure_ep9_step96_20260427_105122",
+  "task": "pick up the black bowl on the ramekin and place it on the plate",
+  "error": "Scene Change",
+  "steps": 97,
+  "expected": 97,
+  "done": false
+}

@@ -1,0 +1,16 @@
+{
+  "index": 192,
+  "id": "c60bd52644bc_handover_mic_demo_clean_seed100015_ep13_step150_20260712_084120",
+  "task": "handover_mic",
+  "instruction": "Pick up the microphone with cylindrical handle and hand it over",
+  "seed": 100015,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Place",
+  "steps": 151,
+  "expected": 151,
+  "done": false,
+  "objects": [
+    "018_microphone"
+  ]
+}

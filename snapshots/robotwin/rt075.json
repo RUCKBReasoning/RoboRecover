@@ -1,0 +1,14 @@
+{
+  "index": 75,
+  "id": "ed8f1f538d92_open_microwave_demo_clean_seed100013_ep12_step91_20260617_150833",
+  "task": "open_microwave",
+  "instruction": "Locate the medium-sized microwave with angled walls and open it using the left arm.",
+  "seed": 100013,
+  "mode": "qpos",
+  "error": "Stage Rollback",
+  "stage": "Approach",
+  "steps": 92,
+  "expected": 92,
+  "done": false,
+  "objects": []
+}

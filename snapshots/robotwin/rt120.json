@@ -1,0 +1,14 @@
+{
+  "index": 120,
+  "id": "de1dce822551_open_microwave_demo_clean_seed23_ep17_step260_20260706_210119",
+  "task": "open_microwave",
+  "instruction": "Grab the medium-sized microwave with angled walls's handle and pull to open it.",
+  "seed": 23,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Move",
+  "steps": 261,
+  "expected": 261,
+  "done": false,
+  "objects": []
+}

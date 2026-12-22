@@ -1,0 +1,9 @@
+{
+  "index": 62,
+  "id": "3d1ec35b34e3_rollout_pick_up_the_tomato_sauce_and_place_it_in_the_basket_failure_ep2_step94_20260427_164219",
+  "task": "pick up the tomato sauce and place it in the basket",
+  "error": "Wrong Target",
+  "steps": 95,
+  "expected": 95,
+  "done": false
+}

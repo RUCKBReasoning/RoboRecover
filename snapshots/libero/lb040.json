@@ -1,0 +1,9 @@
+{
+  "index": 40,
+  "id": "58725967c291_libero_object_pick_the_butter_and_place_it_in_the_basket_20260421_192452",
+  "task": "pick up the butter and place it in the basket",
+  "error": "Wrong Pose",
+  "steps": 247,
+  "expected": 247,
+  "done": false
+}

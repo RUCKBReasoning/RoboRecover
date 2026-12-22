@@ -1,0 +1,16 @@
+{
+  "index": 82,
+  "id": "21e916c1e3a6_place_phone_stand_demo_clean_seed100047_ep30_step135_20260617_170055",
+  "task": "place_phone_stand",
+  "instruction": "Set the palm-sized phone with glossy finish on the L-shaped smooth brown phonestand.",
+  "seed": 100047,
+  "mode": "qpos",
+  "error": "Stage Rollback",
+  "stage": "Approach",
+  "steps": 136,
+  "expected": 136,
+  "done": false,
+  "objects": [
+    "077_phone"
+  ]
+}

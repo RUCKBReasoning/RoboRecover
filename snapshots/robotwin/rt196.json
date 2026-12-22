@@ -1,0 +1,17 @@
+{
+  "index": 196,
+  "id": "0261ecd2ddb8_place_object_stand_demo_clean_seed100029_ep27_step329_20260617_163839",
+  "task": "place_object_stand",
+  "instruction": "Grab the multi-colored rubikscube using the left arm and place on the black frame displaystand with open sides.",
+  "seed": 100029,
+  "mode": "qpos",
+  "error": "Scene Change",
+  "stage": "Approach",
+  "steps": 330,
+  "expected": 330,
+  "done": false,
+  "objects": [
+    "073_rubikscube",
+    "074_displaystand"
+  ]
+}

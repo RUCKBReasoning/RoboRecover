@@ -1,0 +1,17 @@
+{
+  "index": 28,
+  "id": "b0c7c281b626_place_a2b_right_demo_clean_seed100053_ep43_step35_20260708_161725",
+  "task": "place_a2b_right",
+  "instruction": "Put the coffee-box with orange circle to the right of the rubikscube for puzzle solving",
+  "seed": 100053,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 36,
+  "expected": 36,
+  "done": false,
+  "objects": [
+    "113_coffee-box",
+    "073_rubikscube"
+  ]
+}

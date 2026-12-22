@@ -1,0 +1,17 @@
+{
+  "index": 16,
+  "id": "208df383143b_place_object_stand_demo_clean_seed25_ep25_step22_20260701_011927",
+  "task": "place_object_stand",
+  "instruction": "Use the right arm to place the medium-sized bell on the displaystand with angled sides",
+  "seed": 25,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 23,
+  "expected": 23,
+  "done": false,
+  "objects": [
+    "050_bell",
+    "074_displaystand"
+  ]
+}

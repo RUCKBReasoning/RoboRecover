@@ -1,0 +1,9 @@
+{
+  "index": 12,
+  "id": "8bddc75b6664_libero_goal_open_the_middle_layer_of_the_drawer_20260421_202102",
+  "task": "open the middle drawer of the cabinet",
+  "error": "Wrong Pose",
+  "steps": 385,
+  "expected": 385,
+  "done": false
+}

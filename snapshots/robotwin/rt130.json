@@ -1,0 +1,16 @@
+{
+  "index": 130,
+  "id": "8d67ecb2f904_place_phone_stand_demo_clean_seed38_ep25_step75_20260706_173105",
+  "task": "place_phone_stand",
+  "instruction": "Set the modern phone on the L-shaped smooth brown phonestand.",
+  "seed": 38,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Move",
+  "steps": 76,
+  "expected": 76,
+  "done": false,
+  "objects": [
+    "077_phone"
+  ]
+}

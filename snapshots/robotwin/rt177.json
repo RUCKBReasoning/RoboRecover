@@ -1,0 +1,17 @@
+{
+  "index": 177,
+  "id": "838d8c02c2b3_move_stapler_pad_demo_clean_seed100010_ep10_step120_20260712_090422",
+  "task": "move_stapler_pad",
+  "instruction": "Move the rectangular stapler with curved corners to the Red mat.",
+  "seed": 100010,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Place",
+  "steps": 121,
+  "expected": 121,
+  "done": false,
+  "objects": [
+    "048_stapler",
+    "box"
+  ]
+}

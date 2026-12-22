@@ -1,0 +1,9 @@
+{
+  "index": 188,
+  "id": "49a8ac38d4c4_rollout_put_the_bowl_on_the_stove_failure_ep5_step154_20260426_100949",
+  "task": "put the bowl on the stove",
+  "error": "Stage Rollback",
+  "steps": 155,
+  "expected": 155,
+  "done": false
+}

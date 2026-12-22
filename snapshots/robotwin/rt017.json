@@ -1,0 +1,17 @@
+{
+  "index": 17,
+  "id": "65d721013646_place_object_stand_demo_clean_seed100038_ep36_step33_20260617_164059",
+  "task": "place_object_stand",
+  "instruction": "Place the bell with raised round top on the dark brown displaystand with the right arm.",
+  "seed": 100038,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 34,
+  "expected": 34,
+  "done": false,
+  "objects": [
+    "050_bell",
+    "074_displaystand"
+  ]
+}

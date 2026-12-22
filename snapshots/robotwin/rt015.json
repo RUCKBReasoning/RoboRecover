@@ -1,0 +1,17 @@
+{
+  "index": 15,
+  "id": "1eb06ed50adc_place_object_stand_demo_clean_seed4_ep4_step42_20260701_011954",
+  "task": "place_object_stand",
+  "instruction": "Use the right arm to grab the bell with raised round top and place it on the angled rectangular metal displaystand",
+  "seed": 4,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 43,
+  "expected": 43,
+  "done": false,
+  "objects": [
+    "050_bell",
+    "074_displaystand"
+  ]
+}

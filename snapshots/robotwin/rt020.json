@@ -1,0 +1,16 @@
+{
+  "index": 20,
+  "id": "43e6c33c01cd_place_phone_stand_demo_clean_seed100015_ep9_step26_20260617_165102",
+  "task": "place_phone_stand",
+  "instruction": "Set the phone with flat black screen on the silver arm phonestand.",
+  "seed": 100015,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 27,
+  "expected": 27,
+  "done": false,
+  "objects": [
+    "077_phone"
+  ]
+}

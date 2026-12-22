@@ -1,0 +1,16 @@
+{
+  "index": 186,
+  "id": "ede5b5289fe5_put_object_cabinet_demo_clean_seed100030_ep2_step225_20260711_140831",
+  "task": "put_object_cabinet",
+  "instruction": "Open the slanted wooden cabinet's drawer and set the hand-sized dark gray mouse inside with the other arm.",
+  "seed": 100030,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Place",
+  "steps": 226,
+  "expected": 226,
+  "done": false,
+  "objects": [
+    "047_mouse"
+  ]
+}

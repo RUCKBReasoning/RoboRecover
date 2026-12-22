@@ -1,0 +1,18 @@
+{
+  "index": 56,
+  "id": "1805a45ec7bb_blocks_ranking_size_demo_clean_seed6_ep4_step155_20260708_015839",
+  "task": "blocks_ranking_size",
+  "instruction": "Move large block, medium block, and small block to the center table.",
+  "seed": 6,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 156,
+  "expected": 156,
+  "done": false,
+  "objects": [
+    "box",
+    "box",
+    "box"
+  ]
+}

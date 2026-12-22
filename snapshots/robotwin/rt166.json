@@ -1,0 +1,18 @@
+{
+  "index": 166,
+  "id": "45db22a171eb_place_cans_plasticbox_demo_clean_seed18_ep18_step175_20260708_030606",
+  "task": "place_cans_plasticbox",
+  "instruction": "Grab the palm-sized red metal Coca-Cola can and drop it into the portable light blue storage plasticbox, then do the same for the palm-sized red metal Coca-Cola can.",
+  "seed": 18,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Place",
+  "steps": 176,
+  "expected": 176,
+  "done": false,
+  "objects": [
+    "062_plasticbox",
+    "071_can",
+    "071_can"
+  ]
+}

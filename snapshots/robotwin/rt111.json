@@ -1,0 +1,17 @@
+{
+  "index": 111,
+  "id": "a6bb0197c377_place_can_basket_demo_clean_seed25_ep21_step45_20260708_015353",
+  "task": "place_can_basket",
+  "instruction": "Use the right arm to pick the red can, place it into the yellow rectangular basket with dual grips, and lift the basket.",
+  "seed": 25,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 46,
+  "expected": 46,
+  "done": false,
+  "objects": [
+    "110_basket",
+    "071_can"
+  ]
+}

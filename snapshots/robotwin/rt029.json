@@ -1,0 +1,21 @@
+{
+  "index": 29,
+  "id": "8eea79f97dcc_dump_bin_bigbin_demo_clean_seed100129_ep49_step32_20260616_193700",
+  "task": "dump_bin_bigbin",
+  "instruction": "Grab the lightweight round tabletop trashbin and pour the balls.",
+  "seed": 100129,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 33,
+  "expected": 33,
+  "done": false,
+  "objects": [
+    "063_tabletrashbin",
+    "garbage",
+    "garbage",
+    "garbage",
+    "garbage",
+    "garbage"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "index": 126,
+  "id": "e6a82d93998d_rollout_pick_up_the_ketchup_and_place_it_in_the_basket_failure_ep28_step203_20260427_154221",
+  "task": "pick up the ketchup and place it in the basket",
+  "error": "Wrong Pose",
+  "steps": 204,
+  "expected": 204,
+  "done": false
+}

@@ -1,0 +1,19 @@
+{
+  "index": 164,
+  "id": "762792def8e1_stack_blocks_three_demo_clean_seed40_ep39_step269_20260708_021926_shifted_v1",
+  "task": "stack_blocks_three",
+  "instruction": "Move red block, green block, and blue block to the center of the table, then stack blue block on green block and green block on red block.",
+  "seed": 40,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Place",
+  "steps": 270,
+  "expected": 270,
+  "done": false,
+  "objects": [
+    "box",
+    "box",
+    "box"
+  ],
+  "parent_id": "ecdf85760f42_stack_blocks_three_demo_clean_seed40_ep39_step270_20260708_021926"
+}

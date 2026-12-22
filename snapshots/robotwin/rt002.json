@@ -1,0 +1,16 @@
+{
+  "index": 2,
+  "id": "9cc9d8069a53_move_can_pot_demo_clean_seed100048_ep42_step29_20260616_202247",
+  "task": "move_can_pot",
+  "instruction": "Grab the sauce can and set it beside the rounded cooking pot with two handles",
+  "seed": 100048,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 30,
+  "expected": 30,
+  "done": false,
+  "objects": [
+    "105_sauce-can"
+  ]
+}

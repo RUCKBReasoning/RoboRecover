@@ -1,0 +1,9 @@
+{
+  "index": 67,
+  "id": "21d360fbf102_rollout_put_the_bowl_on_the_plate_failure_ep46_step204_20260426_092103",
+  "task": "put the bowl on the plate",
+  "error": "Stage Rollback",
+  "steps": 205,
+  "expected": 205,
+  "done": false
+}

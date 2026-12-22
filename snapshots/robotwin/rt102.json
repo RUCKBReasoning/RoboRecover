@@ -1,0 +1,18 @@
+{
+  "index": 102,
+  "id": "a097119914f9_place_object_basket_demo_clean_seed70_ep46_step46_20260708_030112_shifted_v1",
+  "task": "place_object_basket",
+  "instruction": "Use one arm to grab the hard black box for card deck, place it in the medium basket with smooth texture.",
+  "seed": 70,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 47,
+  "expected": 47,
+  "done": false,
+  "objects": [
+    "110_basket",
+    "081_playingcards"
+  ],
+  "parent_id": "1e1905d4a2e7_place_object_basket_demo_clean_seed70_ep46_step50_20260708_030112"
+}

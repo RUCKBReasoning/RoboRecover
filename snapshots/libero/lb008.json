@@ -1,0 +1,9 @@
+{
+  "index": 8,
+  "id": "714daaf57724_libero_object_pick_the_salad_dressing_and_place_it_in_the_basket_20260421_212333",
+  "task": "pick up the salad dressing and place it in the basket",
+  "error": "Wrong Pose",
+  "steps": 177,
+  "expected": 177,
+  "done": false
+}

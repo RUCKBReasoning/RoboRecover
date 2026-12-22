@@ -1,0 +1,17 @@
+{
+  "index": 115,
+  "id": "e2d21af8cfec_place_object_stand_demo_clean_seed26_ep24_step55_20260708_024008",
+  "task": "place_object_stand",
+  "instruction": "Grab the palm-sized bell, then place it on the hollow rectangular black displaystand",
+  "seed": 26,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 56,
+  "expected": 56,
+  "done": false,
+  "objects": [
+    "050_bell",
+    "074_displaystand"
+  ]
+}

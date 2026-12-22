@@ -1,0 +1,9 @@
+{
+  "index": 168,
+  "id": "22acc8dc0bbc_libero_goal_put_the_bowl_on_the_top_of_the_drawer_20260506_170528",
+  "task": "put the bowl on top of the cabinet",
+  "error": "Wrong Pose",
+  "steps": 259,
+  "expected": 259,
+  "done": false
+}

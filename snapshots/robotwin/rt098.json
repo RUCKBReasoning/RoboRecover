@@ -1,0 +1,16 @@
+{
+  "index": 98,
+  "id": "ac3f4d129cd1_move_can_pot_demo_clean_seed100012_ep11_step42_20260630_152140",
+  "task": "move_can_pot",
+  "instruction": "Pick up the medium sauce can with white label and set it beside the dark gray cooking kitchenpot",
+  "seed": 100012,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 43,
+  "expected": 43,
+  "done": false,
+  "objects": [
+    "105_sauce-can"
+  ]
+}

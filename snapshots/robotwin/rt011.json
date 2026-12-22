@@ -1,0 +1,17 @@
+{
+  "index": 11,
+  "id": "cd0c0190f4c6_stack_blocks_two_demo_clean_seed100036_ep36_step190_20260617_172709",
+  "task": "stack_blocks_two",
+  "instruction": "Use the right arm to move red block to the center, then set the left arm and stack green block on red block.",
+  "seed": 100036,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 191,
+  "expected": 191,
+  "done": false,
+  "objects": [
+    "box",
+    "box"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "index": 22,
+  "id": "fb9a7435cf9e_pick_diverse_bottles_demo_clean_seed38_ep19_step20_20260708_173100",
+  "task": "pick_diverse_bottles",
+  "instruction": "Pick up the plastic soda bottle and the plastic soda bottle together.",
+  "seed": 38,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 21,
+  "expected": 21,
+  "done": false,
+  "objects": [
+    "001_bottle",
+    "001_bottle"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "index": 112,
+  "id": "7ece4b33d282_place_can_basket_demo_clean_seed100037_ep24_step45_20260706_201516",
+  "task": "place_can_basket",
+  "instruction": "Pick the red can with white top, put it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips.",
+  "seed": 100037,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 46,
+  "expected": 46,
+  "done": false,
+  "objects": [
+    "110_basket",
+    "071_can"
+  ]
+}

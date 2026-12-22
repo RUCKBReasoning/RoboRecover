@@ -1,0 +1,18 @@
+{
+  "index": 89,
+  "id": "642252d0bf8a_blocks_ranking_size_demo_clean_seed27_ep23_step220_20260708_192528",
+  "task": "blocks_ranking_size",
+  "instruction": "Place large block, medium block, and small block in order at the table's center.",
+  "seed": 27,
+  "mode": "qpos",
+  "error": "Stage Rollback",
+  "stage": "Approach",
+  "steps": 221,
+  "expected": 221,
+  "done": false,
+  "objects": [
+    "box",
+    "box",
+    "box"
+  ]
+}

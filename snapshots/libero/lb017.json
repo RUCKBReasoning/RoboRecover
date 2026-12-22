@@ -1,0 +1,9 @@
+{
+  "index": 17,
+  "id": "cbbd7e1dc515_rollout_pick_up_the_orange_juice_and_place_it_in_the_basket_failure_ep46_step51_20260408_103826",
+  "task": "pick up the orange juice and place it in the basket",
+  "error": "Wrong Pose",
+  "steps": 52,
+  "expected": 52,
+  "done": false
+}

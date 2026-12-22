@@ -1,0 +1,17 @@
+{
+  "index": 60,
+  "id": "e29f47d78c57_place_a2b_right_demo_clean_seed38_ep34_step20_20260708_161614",
+  "task": "place_a2b_right",
+  "instruction": "Place the handheld rubikscube on the hard black box for card deck's right side.",
+  "seed": 38,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 21,
+  "expected": 21,
+  "done": false,
+  "objects": [
+    "073_rubikscube",
+    "081_playingcards"
+  ]
+}

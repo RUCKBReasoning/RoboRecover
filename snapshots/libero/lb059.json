@@ -1,0 +1,9 @@
+{
+  "index": 59,
+  "id": "dbcc02fce76c_rollout_put_the_bowl_on_top_of_the_cabinet_failure_ep12_step108_20260426_101641",
+  "task": "put the bowl on top of the cabinet",
+  "error": "Wrong Target",
+  "steps": 109,
+  "expected": 109,
+  "done": false
+}

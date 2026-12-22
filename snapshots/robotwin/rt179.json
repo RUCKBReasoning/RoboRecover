@@ -1,0 +1,19 @@
+{
+  "index": 179,
+  "id": "af41278bf70b_blocks_ranking_rgb_demo_clean_seed2030_ep29_step105_20260708_015152",
+  "task": "blocks_ranking_rgb",
+  "instruction": "blocks ranking rgb",
+  "seed": 2030,
+  "mode": "ee",
+  "error": "Wrong Target",
+  "stage": "Place",
+  "steps": 106,
+  "expected": 106,
+  "done": false,
+  "objects": [
+    "box",
+    "box",
+    "box"
+  ],
+  "joint_plan": true
+}

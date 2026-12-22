@@ -1,0 +1,9 @@
+{
+  "index": 124,
+  "id": "853d7a9a7633_rollout_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_failure_ep11_step69_20260408_104117",
+  "task": "pick up the black bowl on the ramekin and place it on the plate",
+  "error": "Wrong Pose",
+  "steps": 70,
+  "expected": 70,
+  "done": false
+}

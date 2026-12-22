@@ -1,0 +1,16 @@
+{
+  "index": 70,
+  "id": "de244f212b24_grab_roller_demo_clean_seed100011_ep10_step26_20260708_184217",
+  "task": "grab_roller",
+  "instruction": "Use arms to grab the smooth wooden roller.",
+  "seed": 100011,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 27,
+  "expected": 27,
+  "done": false,
+  "objects": [
+    "102_roller"
+  ]
+}

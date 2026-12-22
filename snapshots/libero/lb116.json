@@ -1,0 +1,9 @@
+{
+  "index": 116,
+  "id": "41efec0e20b5_rollout_push_the_plate_to_the_front_of_the_stove_failure_ep27_step177_20260426_083312",
+  "task": "push the plate to the front of the stove",
+  "error": "Wrong Pose",
+  "steps": 178,
+  "expected": 178,
+  "done": false
+}

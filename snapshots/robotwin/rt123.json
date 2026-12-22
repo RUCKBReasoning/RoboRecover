@@ -1,0 +1,14 @@
+{
+  "index": 123,
+  "id": "e3f92f1f892f_open_microwave_demo_clean_seed100033_ep24_step91_20260630_161802",
+  "task": "open_microwave",
+  "instruction": "Use the left arm to open the dark gray microwave.",
+  "seed": 100033,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Move",
+  "steps": 92,
+  "expected": 92,
+  "done": false,
+  "objects": []
+}

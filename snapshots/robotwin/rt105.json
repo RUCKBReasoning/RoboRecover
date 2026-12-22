@@ -1,0 +1,17 @@
+{
+  "index": 105,
+  "id": "d99bc63123b8_pick_diverse_bottles_demo_clean_seed55_ep27_step50_20260708_165117",
+  "task": "pick_diverse_bottles",
+  "instruction": "Grab the brown bottle and grab the medium plastic bottle at once.",
+  "seed": 55,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 51,
+  "expected": 51,
+  "done": false,
+  "objects": [
+    "001_bottle",
+    "001_bottle"
+  ]
+}

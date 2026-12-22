@@ -1,0 +1,18 @@
+{
+  "index": 42,
+  "id": "d42169557701_place_cans_plasticbox_demo_clean_seed33_ep33_step35_20260708_030552",
+  "task": "place_cans_plasticbox",
+  "instruction": "Lift the palm-sized red metal Coca-Cola can and the red can, drop both into the hard plastic rectangular box.",
+  "seed": 33,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 36,
+  "expected": 36,
+  "done": false,
+  "objects": [
+    "062_plasticbox",
+    "071_can",
+    "071_can"
+  ]
+}

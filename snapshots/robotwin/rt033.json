@@ -1,0 +1,14 @@
+{
+  "index": 33,
+  "id": "cfe8dbd33c2c_click_bell_demo_clean_seed100003_ep3_step57_20260616_180301",
+  "task": "click_bell",
+  "instruction": "Use the right arm to press the lightweight bell with smooth surface's top center.",
+  "seed": 100003,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 58,
+  "expected": 58,
+  "done": false,
+  "objects": []
+}

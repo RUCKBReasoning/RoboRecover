@@ -1,0 +1,9 @@
+{
+  "index": 192,
+  "id": "e684a0e2cd89_rollout_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_failure_ep6_step139_20260426_171655",
+  "task": "pick up the black bowl on the wooden cabinet and place it on the plate",
+  "error": "Wrong Pose",
+  "steps": 140,
+  "expected": 140,
+  "done": false
+}

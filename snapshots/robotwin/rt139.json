@@ -1,0 +1,16 @@
+{
+  "index": 139,
+  "id": "be2101b802c6_move_can_pot_demo_clean_seed100037_ep35_step112_20260706_161112",
+  "task": "move_can_pot",
+  "instruction": "Pick up the brown sauce can with top lid and set it beside the medium kitchenpot with black handles",
+  "seed": 100037,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Move",
+  "steps": 113,
+  "expected": 113,
+  "done": false,
+  "objects": [
+    "105_sauce-can"
+  ]
+}

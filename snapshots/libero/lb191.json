@@ -1,0 +1,9 @@
+{
+  "index": 191,
+  "id": "f6d7cae70164_rollout_pick_up_the_tomato_sauce_and_place_it_in_the_basket_failure_ep20_step176_20260423_065354",
+  "task": "pick up the tomato sauce and place it in the basket",
+  "error": "Stage Rollback",
+  "steps": 177,
+  "expected": 177,
+  "done": false
+}

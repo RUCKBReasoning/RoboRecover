@@ -1,0 +1,9 @@
+{
+  "index": 177,
+  "id": "85a427bcd7b4_rollout_turn_on_the_stove_failure_ep1_step99_20260501_090646",
+  "task": "turn on the stove",
+  "error": "Stage Rollback",
+  "steps": 100,
+  "expected": 100,
+  "done": false
+}

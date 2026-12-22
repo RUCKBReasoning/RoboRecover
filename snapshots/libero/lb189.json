@@ -1,0 +1,9 @@
+{
+  "index": 189,
+  "id": "3a0cee2599b0_rollout_put_the_wine_bottle_on_the_rack_failure_ep30_step138_20260426_113051",
+  "task": "put the wine bottle on the rack",
+  "error": "Wrong Pose",
+  "steps": 139,
+  "expected": 139,
+  "done": false
+}

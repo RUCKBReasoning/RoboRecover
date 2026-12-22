@@ -1,0 +1,15 @@
+{
+  "index": 46,
+  "id": "730a5a6436d8_open_microwave_demo_clean_seed2028_ep24_step33_20260701_132855",
+  "task": "open_microwave",
+  "instruction": "Move the left arm and open the kitchen microwave with slanted shape.",
+  "seed": 2028,
+  "mode": "ee",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 34,
+  "expected": 34,
+  "done": false,
+  "objects": [],
+  "joint_plan": true
+}

@@ -1,0 +1,18 @@
+{
+  "index": 135,
+  "id": "1f51c671b4a8_place_bread_basket_demo_clean_seed8_ep8_step160_20260708_160609",
+  "task": "place_bread_basket",
+  "instruction": "Grab the soft rectangular bread loaf and the oval-shaped soft bread and drop them into the rectangular breadbasket.",
+  "seed": 8,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Move",
+  "steps": 161,
+  "expected": 161,
+  "done": false,
+  "objects": [
+    "076_breadbasket",
+    "075_bread",
+    "075_bread"
+  ]
+}

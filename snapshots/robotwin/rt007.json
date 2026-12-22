@@ -1,0 +1,17 @@
+{
+  "index": 7,
+  "id": "6c96447e42a7_pick_dual_bottles_demo_clean_seed100017_ep16_step30_20260617_154803",
+  "task": "pick_dual_bottles",
+  "instruction": "Hold the plastic soda bottle in one hand, the green bottle with white label in the other.",
+  "seed": 100017,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 31,
+  "expected": 31,
+  "done": false,
+  "objects": [
+    "001_bottle",
+    "001_bottle"
+  ]
+}

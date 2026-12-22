@@ -1,0 +1,9 @@
+{
+  "index": 153,
+  "id": "ba650c7bf6c7_rollout_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_failure_ep2_step120_20260426_165014",
+  "task": "pick up the black bowl from table center and place it on the plate",
+  "error": "Wrong Target",
+  "steps": 121,
+  "expected": 121,
+  "done": false
+}

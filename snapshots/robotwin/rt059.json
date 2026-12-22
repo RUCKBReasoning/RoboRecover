@@ -1,0 +1,17 @@
+{
+  "index": 59,
+  "id": "2d0fc6b8e518_place_a2b_right_demo_clean_seed35_ep31_step20_20260706_201636",
+  "task": "place_a2b_right",
+  "instruction": "Put the hand-size bright blue stapler to the right of the coffee-box rectangular with smooth texture.",
+  "seed": 35,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 21,
+  "expected": 21,
+  "done": false,
+  "objects": [
+    "048_stapler",
+    "113_coffee-box"
+  ]
+}

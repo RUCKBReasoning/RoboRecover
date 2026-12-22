@@ -1,0 +1,9 @@
+{
+  "index": 78,
+  "id": "008db86c3581_rollout_pick_up_the_chocolate_pudding_and_place_it_in_the_basket_failure_ep45_step100_20260427_115413",
+  "task": "pick up the chocolate pudding and place it in the basket",
+  "error": "Scene Change",
+  "steps": 101,
+  "expected": 101,
+  "done": false
+}

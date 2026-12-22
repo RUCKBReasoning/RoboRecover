@@ -1,0 +1,16 @@
+{
+  "index": 157,
+  "id": "079865b589b7_place_phone_stand_demo_clean_seed100020_ep14_step110_20260630_170158",
+  "task": "place_phone_stand",
+  "instruction": "Set the handheld phone with silver frame on the angled brown phonestand.",
+  "seed": 100020,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Place",
+  "steps": 111,
+  "expected": 111,
+  "done": false,
+  "objects": [
+    "077_phone"
+  ]
+}

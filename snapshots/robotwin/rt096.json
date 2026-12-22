@@ -1,0 +1,17 @@
+{
+  "index": 96,
+  "id": "57fe30d30d7e_place_fan_demo_clean_seed100019_ep15_step100_20260712_093213",
+  "task": "place_fan",
+  "instruction": "Pick the plastic fan and set it on the Navy mat facing the robot.",
+  "seed": 100019,
+  "mode": "qpos",
+  "error": "Stage Rollback",
+  "stage": "Approach",
+  "steps": 101,
+  "expected": 101,
+  "done": false,
+  "objects": [
+    "099_fan",
+    "box"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "index": 107,
+  "id": "1ea3e1f3e821_place_a2b_right_demo_clean_seed100015_ep12_step50_20260706_195314",
+  "task": "place_a2b_right",
+  "instruction": "Put the medium-sized bell to the right of the woodenblock for stacking.",
+  "seed": 100015,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 51,
+  "expected": 51,
+  "done": false,
+  "objects": [
+    "050_bell",
+    "086_woodenblock"
+  ]
+}

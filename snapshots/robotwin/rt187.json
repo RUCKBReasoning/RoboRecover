@@ -1,0 +1,16 @@
+{
+  "index": 187,
+  "id": "f0dd2de76923_put_object_cabinet_demo_clean_seed100129_ep17_step190_20260711_140712",
+  "task": "put_object_cabinet",
+  "instruction": "Pull out the drawer of the slanted wooden cabinet and set the shiny red plastic stapler into it.",
+  "seed": 100129,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Place",
+  "steps": 191,
+  "expected": 191,
+  "done": false,
+  "objects": [
+    "048_stapler"
+  ]
+}

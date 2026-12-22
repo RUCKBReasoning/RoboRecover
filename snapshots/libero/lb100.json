@@ -1,0 +1,9 @@
+{
+  "index": 100,
+  "id": "cbb79cb31323_rollout_pick_up_the_bbq_sauce_and_place_it_in_the_basket_failure_ep15_step197_20260427_111609",
+  "task": "pick up the bbq sauce and place it in the basket",
+  "error": "Scene Change",
+  "steps": 198,
+  "expected": 198,
+  "done": false
+}

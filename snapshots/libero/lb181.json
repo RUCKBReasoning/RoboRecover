@@ -1,0 +1,9 @@
+{
+  "index": 181,
+  "id": "d37be9154ab8_rollout_pick_up_the_orange_juice_and_place_it_in_the_basket_failure_ep23_step53_20260427_160536",
+  "task": "pick up the orange juice and place it in the basket",
+  "error": "Scene Change",
+  "steps": 54,
+  "expected": 54,
+  "done": false
+}

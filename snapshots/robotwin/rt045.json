@@ -1,0 +1,15 @@
+{
+  "index": 45,
+  "id": "3c8d03690089_open_microwave_demo_clean_seed2016_ep12_step57_20260701_132210",
+  "task": "open_microwave",
+  "instruction": "Use the left arm to open the medium-sized rectangular microwave with textured top.",
+  "seed": 2016,
+  "mode": "ee",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 58,
+  "expected": 58,
+  "done": false,
+  "objects": [],
+  "joint_plan": true
+}

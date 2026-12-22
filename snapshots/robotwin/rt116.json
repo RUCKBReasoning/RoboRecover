@@ -1,0 +1,17 @@
+{
+  "index": 116,
+  "id": "81fb1d01b1d7_place_bread_skillet_demo_clean_seed100058_ep21_step40_20260708_014333",
+  "task": "place_bread_skillet",
+  "instruction": "Grab the small loaf-shaped bread and set it in the black skillet",
+  "seed": 100058,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 41,
+  "expected": 41,
+  "done": false,
+  "objects": [
+    "075_bread",
+    "106_skillet"
+  ]
+}

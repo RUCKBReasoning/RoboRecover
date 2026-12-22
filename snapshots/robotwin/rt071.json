@@ -1,0 +1,14 @@
+{
+  "index": 71,
+  "id": "cef969210abb_lift_pot_demo_clean_seed100002_ep1_step50_20260712_085200",
+  "task": "lift_pot",
+  "instruction": "Lift the dark gray cooking kitchenpot using both arms",
+  "seed": 100002,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 51,
+  "expected": 51,
+  "done": false,
+  "objects": []
+}

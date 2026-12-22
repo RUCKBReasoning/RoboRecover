@@ -1,0 +1,18 @@
+{
+  "index": 149,
+  "id": "871e14e45925_place_a2b_left_demo_clean_seed2044_ep35_step93_20260706_161130",
+  "task": "place_a2b_left",
+  "instruction": "place a2b left",
+  "seed": 2044,
+  "mode": "ee",
+  "error": "Wrong Pose",
+  "stage": "Move",
+  "steps": 94,
+  "expected": 94,
+  "done": false,
+  "objects": [
+    "113_coffee-box",
+    "048_stapler"
+  ],
+  "joint_plan": true
+}

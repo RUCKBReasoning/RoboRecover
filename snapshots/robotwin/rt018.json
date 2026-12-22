@@ -1,0 +1,17 @@
+{
+  "index": 18,
+  "id": "e5ba7aa4a519_place_object_stand_demo_clean_seed0_ep0_step35_20260701_011748",
+  "task": "place_object_stand",
+  "instruction": "Use the left arm to place the hand-sized wireless mouse on the angled rectangular metal displaystand.",
+  "seed": 0,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 36,
+  "expected": 36,
+  "done": false,
+  "objects": [
+    "047_mouse",
+    "074_displaystand"
+  ]
+}

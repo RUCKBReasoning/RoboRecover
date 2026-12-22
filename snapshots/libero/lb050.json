@@ -1,0 +1,9 @@
+{
+  "index": 50,
+  "id": "72f63cfc28b3_rollout_pick_up_the_bbq_sauce_and_place_it_in_the_basket_failure_ep7_step33_20260427_112436",
+  "task": "pick up the bbq sauce and place it in the basket",
+  "error": "Wrong Target",
+  "steps": 34,
+  "expected": 34,
+  "done": false
+}

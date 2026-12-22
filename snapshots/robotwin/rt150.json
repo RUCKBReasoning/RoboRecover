@@ -1,0 +1,15 @@
+{
+  "index": 150,
+  "id": "1c50349a6210_press_stapler_demo_clean_seed2004_ep4_step50_20260706_201105",
+  "task": "press_stapler",
+  "instruction": "press stapler",
+  "seed": 2004,
+  "mode": "ee",
+  "error": "Wrong Pose",
+  "stage": "Move",
+  "steps": 51,
+  "expected": 51,
+  "done": false,
+  "objects": [],
+  "joint_plan": true
+}

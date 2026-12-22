@@ -1,0 +1,17 @@
+{
+  "index": 170,
+  "id": "0056092fc8ec_place_can_basket_demo_clean_seed3_ep2_step115_20260708_002027",
+  "task": "place_can_basket",
+  "instruction": "Grab the light brown cylindrical can, put it in the oval basket with medium storage space, lift the oval basket with medium storage space.",
+  "seed": 3,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Place",
+  "steps": 116,
+  "expected": 116,
+  "done": false,
+  "objects": [
+    "110_basket",
+    "071_can"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "index": 171,
+  "id": "f065964d896f_place_can_basket_demo_clean_seed100054_ep36_step103_20260706_154350",
+  "task": "place_can_basket",
+  "instruction": "Use the right arm to pick the cylindrical can with smooth surface, drop it into the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture.",
+  "seed": 100054,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Place",
+  "steps": 104,
+  "expected": 104,
+  "done": false,
+  "objects": [
+    "110_basket",
+    "071_can"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "index": 119,
+  "id": "ac82a9cd3e7d_rollout_open_the_middle_drawer_of_the_cabinet_failure_ep18_step153_20260428_120717",
+  "task": "open the middle drawer of the cabinet",
+  "error": "Wrong Pose",
+  "steps": 154,
+  "expected": 154,
+  "done": false
+}

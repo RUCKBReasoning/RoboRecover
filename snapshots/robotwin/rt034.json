@@ -1,0 +1,14 @@
+{
+  "index": 34,
+  "id": "0208c1e4d48b_click_bell_demo_clean_seed100041_ep41_step239_20260616_183757",
+  "task": "click_bell",
+  "instruction": "Click the smooth metal bell's top center on the table.",
+  "seed": 100041,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 240,
+  "expected": 240,
+  "done": false,
+  "objects": []
+}

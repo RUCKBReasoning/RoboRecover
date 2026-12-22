@@ -1,0 +1,16 @@
+{
+  "index": 154,
+  "id": "78bb0f26f8d2_beat_block_hammer_demo_clean_seed100002_ep1_step106_20260616_164750",
+  "task": "beat_block_hammer",
+  "instruction": "Use the left arm to grab the hammer with claw and smooth head, beat the block.",
+  "seed": 100002,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Place",
+  "steps": 107,
+  "expected": 107,
+  "done": false,
+  "objects": [
+    "020_hammer"
+  ]
+}

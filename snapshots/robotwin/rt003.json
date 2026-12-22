@@ -1,0 +1,16 @@
+{
+  "index": 3,
+  "id": "1305d897ec2e_move_can_pot_demo_clean_seed25_ep25_step36_20260630_184324",
+  "task": "move_can_pot",
+  "instruction": "Pick up the sauce can with round ridged lid and set it beside the smooth gray pot with matte finish",
+  "seed": 25,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 37,
+  "expected": 37,
+  "done": false,
+  "objects": [
+    "105_sauce-can"
+  ]
+}

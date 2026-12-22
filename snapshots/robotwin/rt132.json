@@ -1,0 +1,17 @@
+{
+  "index": 132,
+  "id": "b2a50138b1e2_stack_blocks_two_demo_clean_seed43_ep42_step272_20260706_021304",
+  "task": "stack_blocks_two",
+  "instruction": "Place red block in the center, then stack green block on it.",
+  "seed": 43,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Move",
+  "steps": 273,
+  "expected": 273,
+  "done": false,
+  "objects": [
+    "box",
+    "box"
+  ]
+}

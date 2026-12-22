@@ -1,0 +1,16 @@
+{
+  "index": 1,
+  "id": "f72c9bb06e34_move_can_pot_demo_clean_seed100028_ep26_step31_20260616_200456",
+  "task": "move_can_pot",
+  "instruction": "Use the left arm to pick up the sauce can with smooth surface, move it near the compact kitchenpot with lid-like surface",
+  "seed": 100028,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 32,
+  "expected": 32,
+  "done": false,
+  "objects": [
+    "105_sauce-can"
+  ]
+}

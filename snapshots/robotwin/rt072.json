@@ -1,0 +1,18 @@
+{
+  "index": 72,
+  "id": "b1d1418f5688_stack_blocks_two_demo_clean_seed2037_ep37_step166_20260706_020545",
+  "task": "stack_blocks_two",
+  "instruction": "stack blocks two",
+  "seed": 2037,
+  "mode": "ee",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 167,
+  "expected": 167,
+  "done": false,
+  "objects": [
+    "box",
+    "box"
+  ],
+  "joint_plan": true
+}

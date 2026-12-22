@@ -1,0 +1,17 @@
+{
+  "index": 57,
+  "id": "c77db3871d38_place_a2b_right_demo_clean_seed2_ep1_step20_20260706_213141",
+  "task": "place_a2b_right",
+  "instruction": "Place the smartphone with black display on the lightweight bell with smooth surface's right side.",
+  "seed": 2,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 21,
+  "expected": 21,
+  "done": false,
+  "objects": [
+    "077_phone",
+    "050_bell"
+  ]
+}

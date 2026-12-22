@@ -1,0 +1,9 @@
+{
+  "index": 180,
+  "id": "d9b976e39400_rollout_pick_up_the_milk_and_place_it_in_the_basket_failure_ep7_step89_20260427_160324",
+  "task": "pick up the milk and place it in the basket",
+  "error": "Wrong Pose",
+  "steps": 90,
+  "expected": 90,
+  "done": false
+}

@@ -1,0 +1,9 @@
+{
+  "index": 61,
+  "id": "cf7f968550db_rollout_put_the_bowl_on_the_stove_failure_ep2_step67_20260426_095809",
+  "task": "put the bowl on the stove",
+  "error": "Wrong Target",
+  "steps": 68,
+  "expected": 68,
+  "done": false
+}

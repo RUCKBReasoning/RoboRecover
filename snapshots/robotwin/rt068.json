@@ -1,0 +1,16 @@
+{
+  "index": 68,
+  "id": "cdbcc73c7a15_handover_block_demo_clean_seed100011_ep9_step10_20260709_123819",
+  "task": "handover_block",
+  "instruction": "Use the left arm to grab the red block, transfer it to the right hand, and set it onto the blue pad.",
+  "seed": 100011,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 11,
+  "expected": 11,
+  "done": false,
+  "objects": [
+    "box"
+  ]
+}

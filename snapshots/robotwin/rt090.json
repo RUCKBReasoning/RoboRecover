@@ -1,0 +1,17 @@
+{
+  "index": 90,
+  "id": "427f87732c52_place_object_stand_demo_clean_seed45_ep42_step93_20260706_154829",
+  "task": "place_object_stand",
+  "instruction": "Use the left arm to grab the bell with raised round top and place it on the displaystand with hollow center",
+  "seed": 45,
+  "mode": "qpos",
+  "error": "Stage Rollback",
+  "stage": "Approach",
+  "steps": 94,
+  "expected": 94,
+  "done": false,
+  "objects": [
+    "050_bell",
+    "074_displaystand"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "index": 23,
+  "id": "b97f35976f37_rollout_pick_up_the_salad_dressing_and_place_it_in_the_basket_failure_ep41_step134_20260423_065038",
+  "task": "pick up the salad dressing and place it in the basket",
+  "error": "Wrong Pose",
+  "steps": 135,
+  "expected": 135,
+  "done": false
+}

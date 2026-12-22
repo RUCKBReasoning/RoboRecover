@@ -1,0 +1,9 @@
+{
+  "index": 144,
+  "id": "3d523e1bd02c_rollout_put_the_bowl_on_the_plate_failure_ep40_step188_20260426_091953",
+  "task": "put the bowl on the plate",
+  "error": "Wrong Pose",
+  "steps": 189,
+  "expected": 189,
+  "done": false
+}

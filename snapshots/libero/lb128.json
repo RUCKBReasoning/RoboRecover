@@ -1,0 +1,9 @@
+{
+  "index": 128,
+  "id": "b88b24d99e98_rollout_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_failure_ep45_step85_20260408_115706",
+  "task": "pick up the black bowl next to the plate and place it on the plate",
+  "error": "Wrong Pose",
+  "steps": 86,
+  "expected": 86,
+  "done": false
+}

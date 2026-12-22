@@ -1,0 +1,9 @@
+{
+  "index": 80,
+  "id": "ee9f4f71a657_rollout_pick_up_the_milk_and_place_it_in_the_basket_failure_ep17_step94_20260427_155646",
+  "task": "pick up the milk and place it in the basket",
+  "error": "Scene Change",
+  "steps": 95,
+  "expected": 95,
+  "done": false
+}

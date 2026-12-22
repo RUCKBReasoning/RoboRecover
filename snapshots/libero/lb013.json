@@ -1,0 +1,9 @@
+{
+  "index": 13,
+  "id": "9d5ad01bac59_libero_spatial_pick_the_akita_black_bowl_next_to_the_plate_and_place_it_on_the_plate_20260421_211034",
+  "task": "pick up the black bowl next to the plate and place it on the plate",
+  "error": "Wrong Pose",
+  "steps": 224,
+  "expected": 224,
+  "done": false
+}

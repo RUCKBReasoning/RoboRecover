@@ -1,0 +1,17 @@
+{
+  "index": 169,
+  "id": "223532874a52_place_object_basket_demo_clean_seed100006_ep4_step125_20260708_014757",
+  "task": "place_object_basket",
+  "instruction": "Pick up the teal toycar, place it in the basket with rounded edges, move the basket with rounded edges.",
+  "seed": 100006,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Place",
+  "steps": 126,
+  "expected": 126,
+  "done": false,
+  "objects": [
+    "110_basket",
+    "057_toycar"
+  ]
+}

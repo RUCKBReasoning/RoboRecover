@@ -1,0 +1,9 @@
+{
+  "index": 68,
+  "id": "2be2860acaa3_rollout_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_failure_ep32_step114_20260408_115834",
+  "task": "pick up the black bowl on the wooden cabinet and place it on the plate",
+  "error": "Stage Rollback",
+  "steps": 115,
+  "expected": 115,
+  "done": false
+}

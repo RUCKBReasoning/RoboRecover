@@ -1,0 +1,18 @@
+{
+  "index": 185,
+  "id": "0847ca505ef3_put_bottles_dustbin_demo_clean_seed100032_ep20_step285_20260711_114759",
+  "task": "put_bottles_dustbin",
+  "instruction": "Use arms to grab the yellow plastic bottle, the plastic bottle, and the medium black bottle and drop them into the smooth surface dustbin.",
+  "seed": 100032,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Place",
+  "steps": 286,
+  "expected": 286,
+  "done": false,
+  "objects": [
+    "114_bottle",
+    "114_bottle",
+    "114_bottle"
+  ]
+}

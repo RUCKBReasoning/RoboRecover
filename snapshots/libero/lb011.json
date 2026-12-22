@@ -1,0 +1,9 @@
+{
+  "index": 11,
+  "id": "9286a7f05b5b_libero_goal_put_the_cream_cheese_on_the_bowl_20260421_202153",
+  "task": "put the cream cheese in the bowl",
+  "error": "Wrong Pose",
+  "steps": 168,
+  "expected": 168,
+  "done": false
+}

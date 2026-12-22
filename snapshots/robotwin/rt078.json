@@ -1,0 +1,14 @@
+{
+  "index": 78,
+  "id": "639ec2996700_open_microwave_demo_clean_seed37_ep29_step114_20260706_171012",
+  "task": "open_microwave",
+  "instruction": "Pull the gray and yellow rectangular microwave open with the left arm.",
+  "seed": 37,
+  "mode": "qpos",
+  "error": "Stage Rollback",
+  "stage": "Approach",
+  "steps": 115,
+  "expected": 115,
+  "done": false,
+  "objects": []
+}

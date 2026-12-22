@@ -1,0 +1,14 @@
+{
+  "index": 36,
+  "id": "71369c1355bf_click_bell_demo_clean_seed100026_ep26_step125_20260616_182438",
+  "task": "click_bell",
+  "instruction": "Find the bell with raised round top and click its top center.",
+  "seed": 100026,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 126,
+  "expected": 126,
+  "done": false,
+  "objects": []
+}

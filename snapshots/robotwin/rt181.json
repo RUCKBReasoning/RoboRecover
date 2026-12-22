@@ -1,0 +1,18 @@
+{
+  "index": 181,
+  "id": "0829489c454c_blocks_ranking_rgb_demo_clean_seed11_ep11_step100_20260708_170450",
+  "task": "blocks_ranking_rgb",
+  "instruction": "Set red block on the left, then green block in the center, and finally blue block on the right.",
+  "seed": 11,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Place",
+  "steps": 101,
+  "expected": 101,
+  "done": false,
+  "objects": [
+    "box",
+    "box",
+    "box"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "index": 84,
+  "id": "9573bc7ec485_rollout_pick_up_the_salad_dressing_and_place_it_in_the_basket_failure_ep49_step155_20260427_163258",
+  "task": "pick up the salad dressing and place it in the basket",
+  "error": "Scene Change",
+  "steps": 156,
+  "expected": 156,
+  "done": false
+}

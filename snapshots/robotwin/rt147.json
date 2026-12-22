@@ -1,0 +1,14 @@
+{
+  "index": 147,
+  "id": "f7afa7e76d6f_click_bell_demo_clean_seed100006_ep6_step94_20260705_184220",
+  "task": "click_bell",
+  "instruction": "Click the bell with raised round top's top center on the table.",
+  "seed": 100006,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Move",
+  "steps": 95,
+  "expected": 95,
+  "done": false,
+  "objects": []
+}

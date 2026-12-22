@@ -1,0 +1,17 @@
+{
+  "index": 113,
+  "id": "60b9512ffa5b_place_can_basket_demo_clean_seed100022_ep16_step50_20260706_162619",
+  "task": "place_can_basket",
+  "instruction": "Grab the hand-sized can with metallic finish, drop it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture.",
+  "seed": 100022,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 51,
+  "expected": 51,
+  "done": false,
+  "objects": [
+    "110_basket",
+    "071_can"
+  ]
+}

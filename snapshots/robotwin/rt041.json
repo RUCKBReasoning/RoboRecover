@@ -1,0 +1,16 @@
+{
+  "index": 41,
+  "id": "0b36e90f90d7_beat_block_hammer_demo_clean_seed100048_ep35_step27_20260616_170715",
+  "task": "beat_block_hammer",
+  "instruction": "Grab the hammer with claw and smooth head and strike the block",
+  "seed": 100048,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 28,
+  "expected": 28,
+  "done": false,
+  "objects": [
+    "020_hammer"
+  ]
+}

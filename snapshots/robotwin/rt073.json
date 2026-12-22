@@ -1,0 +1,14 @@
+{
+  "index": 73,
+  "id": "e2678e63d8d7_open_microwave_demo_clean_seed100047_ep42_step86_20260617_153044",
+  "task": "open_microwave",
+  "instruction": "Grab the medium gray microwave with top vents's handle and pull to open it.",
+  "seed": 100047,
+  "mode": "qpos",
+  "error": "Stage Rollback",
+  "stage": "Approach",
+  "steps": 87,
+  "expected": 87,
+  "done": false,
+  "objects": []
+}

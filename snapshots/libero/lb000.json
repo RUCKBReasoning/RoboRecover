@@ -1,0 +1,9 @@
+{
+  "index": 0,
+  "id": "cc14005606f6_rollout_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_failure_ep30_step132_20260428_063417",
+  "task": "pick up the book and place it in the back compartment of the caddy",
+  "error": "Wrong Pose",
+  "steps": 133,
+  "expected": 133,
+  "done": false
+}

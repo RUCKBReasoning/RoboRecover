@@ -1,0 +1,9 @@
+{
+  "index": 57,
+  "id": "35dee9ddb3da_rollout_put_the_cream_cheese_in_the_bowl_failure_ep13_step41_20260426_105127",
+  "task": "put the cream cheese in the bowl",
+  "error": "Wrong Target",
+  "steps": 42,
+  "expected": 42,
+  "done": false
+}

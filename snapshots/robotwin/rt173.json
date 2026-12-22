@@ -1,0 +1,17 @@
+{
+  "index": 173,
+  "id": "d06504fe9c29_place_object_stand_demo_clean_seed100017_ep16_step108_20260617_162759",
+  "task": "place_object_stand",
+  "instruction": "Place the hand-size bright blue stapler on the black displaystand with the left arm.",
+  "seed": 100017,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Place",
+  "steps": 109,
+  "expected": 109,
+  "done": false,
+  "objects": [
+    "048_stapler",
+    "074_displaystand"
+  ]
+}

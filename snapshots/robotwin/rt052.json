@@ -1,0 +1,18 @@
+{
+  "index": 52,
+  "id": "0c4e02867069_blocks_ranking_size_demo_clean_seed100005_ep5_step165_20260704_181300",
+  "task": "blocks_ranking_size",
+  "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+  "seed": 100005,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 166,
+  "expected": 166,
+  "done": false,
+  "objects": [
+    "box",
+    "box",
+    "box"
+  ]
+}

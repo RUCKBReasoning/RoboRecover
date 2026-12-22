@@ -1,0 +1,18 @@
+{
+  "index": 63,
+  "id": "2b2f4ef7b50d_place_bread_basket_demo_clean_seed24_ep24_step185_20260708_160547",
+  "task": "place_bread_basket",
+  "instruction": "Grab the small loaf-shaped bread and the round braided loaf with two arms, place in the breadbasket with smooth bottom grid sides.",
+  "seed": 24,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 186,
+  "expected": 186,
+  "done": false,
+  "objects": [
+    "076_breadbasket",
+    "075_bread",
+    "075_bread"
+  ]
+}

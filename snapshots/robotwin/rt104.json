@@ -1,0 +1,17 @@
+{
+  "index": 104,
+  "id": "2237a691d348_pick_diverse_bottles_demo_clean_seed10_ep5_step50_20260708_005917",
+  "task": "pick_diverse_bottles",
+  "instruction": "Use each arm to grab the cylindrical bottle with curved sides and the bottle with ridged orange grip.",
+  "seed": 10,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 51,
+  "expected": 51,
+  "done": false,
+  "objects": [
+    "001_bottle",
+    "001_bottle"
+  ]
+}

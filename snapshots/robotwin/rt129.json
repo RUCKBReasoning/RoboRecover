@@ -1,0 +1,14 @@
+{
+  "index": 129,
+  "id": "30f57bfa23da_open_microwave_demo_clean_seed100037_ep27_step297_20260630_162000",
+  "task": "open_microwave",
+  "instruction": "Open the gray and yellow rectangular microwave by pulling its door handle.",
+  "seed": 100037,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Move",
+  "steps": 298,
+  "expected": 298,
+  "done": false,
+  "objects": []
+}

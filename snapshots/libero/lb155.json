@@ -1,0 +1,9 @@
+{
+  "index": 155,
+  "id": "8334543fd0e8_rollout_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_failure_ep29_step203_20260427_093904",
+  "task": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+  "error": "Scene Change",
+  "steps": 204,
+  "expected": 204,
+  "done": false
+}

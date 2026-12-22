@@ -1,0 +1,9 @@
+{
+  "index": 76,
+  "id": "e98b800ccc13_rollout_pick_up_the_ketchup_and_place_it_in_the_basket_failure_ep43_step161_20260427_155156",
+  "task": "pick up the ketchup and place it in the basket",
+  "error": "Scene Change",
+  "steps": 162,
+  "expected": 162,
+  "done": false
+}

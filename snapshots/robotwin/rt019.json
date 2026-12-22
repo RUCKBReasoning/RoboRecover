@@ -1,0 +1,16 @@
+{
+  "index": 19,
+  "id": "2018adafa25c_place_phone_stand_demo_clean_seed100002_ep2_step29_20260617_164900",
+  "task": "place_phone_stand",
+  "instruction": "Set the phone with shiny black back on the L-shaped smooth brown phonestand.",
+  "seed": 100002,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 30,
+  "expected": 30,
+  "done": false,
+  "objects": [
+    "077_phone"
+  ]
+}

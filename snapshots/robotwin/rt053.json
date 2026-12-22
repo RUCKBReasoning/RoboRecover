@@ -1,0 +1,18 @@
+{
+  "index": 53,
+  "id": "107f9bb2c1db_blocks_ranking_size_demo_clean_seed46_ep40_step180_20260708_005143",
+  "task": "blocks_ranking_size",
+  "instruction": "Take large block, medium block, and small block to the table center.",
+  "seed": 46,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 181,
+  "expected": 181,
+  "done": false,
+  "objects": [
+    "box",
+    "box",
+    "box"
+  ]
+}

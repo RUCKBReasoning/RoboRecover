@@ -1,0 +1,19 @@
+{
+  "index": 194,
+  "id": "ea2769834048_place_bread_basket_demo_clean_seed2005_ep5_step250_20260708_155921",
+  "task": "place_bread_basket",
+  "instruction": "place bread basket",
+  "seed": 2005,
+  "mode": "ee",
+  "error": "Scene Change",
+  "stage": "Place",
+  "steps": 251,
+  "expected": 251,
+  "done": false,
+  "objects": [
+    "076_breadbasket",
+    "075_bread",
+    "075_bread"
+  ],
+  "joint_plan": true
+}

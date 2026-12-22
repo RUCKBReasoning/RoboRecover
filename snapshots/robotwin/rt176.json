@@ -1,0 +1,16 @@
+{
+  "index": 176,
+  "id": "120e3c3639c2_hanging_mug_demo_clean_seed100030_ep24_step290_20260710_143617",
+  "task": "hanging_mug",
+  "instruction": "Pick the beige coffee mug from the table, rotate it, place it in the middle, and hang it onto the medium-sized rack.",
+  "seed": 100030,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Place",
+  "steps": 291,
+  "expected": 291,
+  "done": false,
+  "objects": [
+    "039_mug"
+  ]
+}

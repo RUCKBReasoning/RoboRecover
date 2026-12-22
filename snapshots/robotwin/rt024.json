@@ -1,0 +1,17 @@
+{
+  "index": 24,
+  "id": "7288cda21c84_pick_diverse_bottles_demo_clean_seed95_ep38_step20_20260708_172953",
+  "task": "pick_diverse_bottles",
+  "instruction": "Pick up the medium bottle with one arm, grab the medium plastic bottle with the other.",
+  "seed": 95,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 21,
+  "expected": 21,
+  "done": false,
+  "objects": [
+    "001_bottle",
+    "001_bottle"
+  ]
+}

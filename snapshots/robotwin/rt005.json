@@ -1,0 +1,17 @@
+{
+  "index": 5,
+  "id": "302675395087_pick_dual_bottles_demo_clean_seed100002_ep2_step25_20260617_154116",
+  "task": "pick_dual_bottles",
+  "instruction": "Pick the brown bottle, then pick the green bottle.",
+  "seed": 100002,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 26,
+  "expected": 26,
+  "done": false,
+  "objects": [
+    "001_bottle",
+    "001_bottle"
+  ]
+}

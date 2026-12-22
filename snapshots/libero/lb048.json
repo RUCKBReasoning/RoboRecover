@@ -1,0 +1,9 @@
+{
+  "index": 48,
+  "id": "c1e4bce58246_rollout_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_failure_ep2_step94_20260426_165940",
+  "task": "pick up the black bowl next to the cookie box and place it on the plate",
+  "error": "Wrong Target",
+  "steps": 95,
+  "expected": 95,
+  "done": false
+}

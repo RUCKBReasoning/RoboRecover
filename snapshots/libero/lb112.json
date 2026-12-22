@@ -1,0 +1,9 @@
+{
+  "index": 112,
+  "id": "f680d427cd1e_rollout_task3_open_the_top_drawer_and_put_the_bowl_inside_failure_ep16_step139_20260408_125536",
+  "task": "open the top drawer and put the bowl inside",
+  "error": "Wrong Pose",
+  "steps": 140,
+  "expected": 140,
+  "done": false
+}

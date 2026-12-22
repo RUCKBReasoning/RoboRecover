@@ -1,0 +1,16 @@
+{
+  "index": 65,
+  "id": "c23f8dac25df_put_object_cabinet_demo_clean_seed100146_ep19_step35_20260711_141127",
+  "task": "put_object_cabinet",
+  "instruction": "Pull out the drawer of the cabinet with light wood panels and set the soap with smooth grooves into it.",
+  "seed": 100146,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 36,
+  "expected": 36,
+  "done": false,
+  "objects": [
+    "107_soap"
+  ]
+}

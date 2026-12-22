@@ -1,0 +1,17 @@
+{
+  "index": 43,
+  "id": "66cddb442dcf_place_can_basket_demo_clean_seed68_ep44_step35_20260706_201312",
+  "task": "place_can_basket",
+  "instruction": "Use the right arm to pick the can with gold logo design, place it into the medium-sized basket with perforated texture, and lift the basket.",
+  "seed": 68,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 36,
+  "expected": 36,
+  "done": false,
+  "objects": [
+    "110_basket",
+    "071_can"
+  ]
+}

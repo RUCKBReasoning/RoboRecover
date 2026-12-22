@@ -1,0 +1,9 @@
+{
+  "index": 27,
+  "id": "e6520b88a8e1_rollout_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_failure_ep6_step192_20260408_101140",
+  "task": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+  "error": "Wrong Pose",
+  "steps": 193,
+  "expected": 193,
+  "done": false
+}

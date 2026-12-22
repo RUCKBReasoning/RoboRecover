@@ -1,0 +1,9 @@
+{
+  "index": 4,
+  "id": "313ea10e6f0f_rollout_pick_up_the_chocolate_pudding_and_place_it_in_the_basket_failure_ep27_step142_20260427_115240",
+  "task": "pick up the chocolate pudding and place it in the basket",
+  "error": "Wrong Pose",
+  "steps": 143,
+  "expected": 143,
+  "done": false
+}

@@ -1,0 +1,17 @@
+{
+  "index": 183,
+  "id": "3d410b61eb6f_stack_blocks_two_demo_clean_seed31_ep30_step272_20260706_020911",
+  "task": "stack_blocks_two",
+  "instruction": "Move red block and green block to the center and place green block atop red block.",
+  "seed": 31,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Place",
+  "steps": 273,
+  "expected": 273,
+  "done": false,
+  "objects": [
+    "box",
+    "box"
+  ]
+}

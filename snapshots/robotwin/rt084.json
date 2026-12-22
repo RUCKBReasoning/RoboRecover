@@ -1,0 +1,21 @@
+{
+  "index": 84,
+  "id": "a6839cfe1288_dump_bin_bigbin_demo_clean_seed100125_ep47_step64_20260616_193541",
+  "task": "dump_bin_bigbin",
+  "instruction": "Pour the small bin for table waste into the big bin.",
+  "seed": 100125,
+  "mode": "qpos",
+  "error": "Stage Rollback",
+  "stage": "Approach",
+  "steps": 65,
+  "expected": 65,
+  "done": false,
+  "objects": [
+    "063_tabletrashbin",
+    "garbage",
+    "garbage",
+    "garbage",
+    "garbage",
+    "garbage"
+  ]
+}

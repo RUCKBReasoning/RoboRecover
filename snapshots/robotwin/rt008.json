@@ -1,0 +1,18 @@
+{
+  "index": 8,
+  "id": "3c26725d9e4e_pick_dual_bottles_demo_clean_seed2029_ep27_step30_20260701_134218",
+  "task": "pick_dual_bottles",
+  "instruction": "Pick up the plastic soda bottle and the green bottle with white label simultaneously.",
+  "seed": 2029,
+  "mode": "ee",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 31,
+  "expected": 31,
+  "done": false,
+  "objects": [
+    "001_bottle",
+    "001_bottle"
+  ],
+  "joint_plan": true
+}

@@ -1,0 +1,16 @@
+{
+  "index": 109,
+  "id": "1a97eb5244b5_place_phone_stand_demo_clean_seed100019_ep13_step111_20260617_165243",
+  "task": "place_phone_stand",
+  "instruction": "Set the modern phone on the dark green phonestand.",
+  "seed": 100019,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 112,
+  "expected": 112,
+  "done": false,
+  "objects": [
+    "077_phone"
+  ]
+}

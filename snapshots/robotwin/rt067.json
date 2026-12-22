@@ -1,0 +1,14 @@
+{
+  "index": 67,
+  "id": "5b1dd7ad103c_turn_switch_demo_clean_seed100002_ep2_step45_20260711_124619",
+  "task": "turn_switch",
+  "instruction": "Press the small flat switch tan top using the right arm",
+  "seed": 100002,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 46,
+  "expected": 46,
+  "done": false,
+  "objects": []
+}

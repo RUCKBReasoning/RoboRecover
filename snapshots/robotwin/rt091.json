@@ -1,0 +1,18 @@
+{
+  "index": 91,
+  "id": "d70688c8e9fc_put_bottles_dustbin_demo_clean_seed100033_ep21_step225_20260711_114831",
+  "task": "put_bottles_dustbin",
+  "instruction": "Pick up the yellow plastic bottle and toss it into the simple black garbage bin; repeat for the plastic bottle and the plastic bottle with ridges near bottom.",
+  "seed": 100033,
+  "mode": "qpos",
+  "error": "Stage Rollback",
+  "stage": "Approach",
+  "steps": 226,
+  "expected": 226,
+  "done": false,
+  "objects": [
+    "114_bottle",
+    "114_bottle",
+    "114_bottle"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "index": 191,
+  "id": "0edfca63418d_handover_mic_demo_clean_seed100001_ep1_step170_20260709_134530",
+  "task": "handover_mic",
+  "instruction": "Take hold of the black and white plastic microphone and hand it over.",
+  "seed": 100001,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Place",
+  "steps": 171,
+  "expected": 171,
+  "done": false,
+  "objects": [
+    "018_microphone"
+  ]
+}

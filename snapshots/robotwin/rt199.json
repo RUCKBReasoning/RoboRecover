@@ -1,0 +1,18 @@
+{
+  "index": 199,
+  "id": "21c5b5bcefa6_put_bottles_dustbin_demo_clean_seed100002_ep1_step90_20260711_112831",
+  "task": "put_bottles_dustbin",
+  "instruction": "Pick up the yellow bottle with elongated cylinder body, the plastic bottle, and the medium black bottle one by one and drop them into the smooth surface dustbin.",
+  "seed": 100002,
+  "mode": "qpos",
+  "error": "Scene Change",
+  "stage": "Approach",
+  "steps": 91,
+  "expected": 91,
+  "done": false,
+  "objects": [
+    "114_bottle",
+    "114_bottle",
+    "114_bottle"
+  ]
+}

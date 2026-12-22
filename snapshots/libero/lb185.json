@@ -1,0 +1,9 @@
+{
+  "index": 185,
+  "id": "c8fe7271fc3e_rollout_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_failure_ep7_step156_20260425_154802",
+  "task": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+  "error": "Wrong Pose",
+  "steps": 157,
+  "expected": 157,
+  "done": false
+}

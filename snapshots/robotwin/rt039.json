@@ -1,0 +1,14 @@
+{
+  "index": 39,
+  "id": "1703560a2ba3_click_bell_demo_clean_seed100049_ep49_step135_20260616_184942",
+  "task": "click_bell",
+  "instruction": "Use the right arm to press the blue bell with glossy finish's top center.",
+  "seed": 100049,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 136,
+  "expected": 136,
+  "done": false,
+  "objects": []
+}

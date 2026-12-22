@@ -1,0 +1,9 @@
+{
+  "index": 91,
+  "id": "2782ea5e7f95_rollout_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_failure_ep14_step139_20260427_094456",
+  "task": "pick up the black bowl next to the cookie box and place it on the plate",
+  "error": "Scene Change",
+  "steps": 140,
+  "expected": 140,
+  "done": false
+}

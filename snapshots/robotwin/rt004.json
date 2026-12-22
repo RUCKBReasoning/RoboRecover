@@ -1,0 +1,17 @@
+{
+  "index": 4,
+  "id": "562cd138b325_pick_dual_bottles_demo_clean_seed1_ep1_step33_20260630_192323",
+  "task": "pick_dual_bottles",
+  "instruction": "Pick the bottle with red screw cap, then pick the green bottle with white label.",
+  "seed": 1,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 34,
+  "expected": 34,
+  "done": false,
+  "objects": [
+    "001_bottle",
+    "001_bottle"
+  ]
+}

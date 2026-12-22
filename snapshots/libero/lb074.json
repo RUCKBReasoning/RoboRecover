@@ -1,0 +1,9 @@
+{
+  "index": 74,
+  "id": "ba3f008b0f59_rollout_pick_up_the_alphabet_soup_and_place_it_in_the_basket_failure_ep14_step149_20260422_155355",
+  "task": "pick up the alphabet soup and place it in the basket",
+  "error": "Stage Rollback",
+  "steps": 150,
+  "expected": 150,
+  "done": false
+}

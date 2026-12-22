@@ -1,0 +1,18 @@
+{
+  "index": 114,
+  "id": "c009a40c7383_blocks_ranking_rgb_demo_clean_seed35_ep35_step205_20260708_171255",
+  "task": "blocks_ranking_rgb",
+  "instruction": "Arrange red block, green block, and blue block in a row with red block on the left, green block in the middle, and blue block on the right.",
+  "seed": 35,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Contact",
+  "steps": 206,
+  "expected": 206,
+  "done": false,
+  "objects": [
+    "box",
+    "box",
+    "box"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "index": 187,
+  "id": "c8a7cb9f7013_rollout_put_the_bowl_on_the_plate_failure_ep5_step38_20260426_092142",
+  "task": "put the bowl on the plate",
+  "error": "Wrong Target",
+  "steps": 39,
+  "expected": 39,
+  "done": false
+}

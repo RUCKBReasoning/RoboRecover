@@ -1,0 +1,9 @@
+{
+  "index": 172,
+  "id": "e0e5212eaed4_rollout_put_both_moka_pots_on_the_stove_failure_ep33_step192_20260428_070553",
+  "task": "put both moka pots on the stove",
+  "error": "Wrong Pose",
+  "steps": 193,
+  "expected": 193,
+  "done": false
+}

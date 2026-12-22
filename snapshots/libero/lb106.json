@@ -1,0 +1,9 @@
+{
+  "index": 106,
+  "id": "2ff1e001ce5b_libero_object_pick_the_tomato_sauce_and_place_it_in_the_basket_20260506_171221",
+  "task": "pick up the tomato sauce and place it in the basket",
+  "error": "Wrong Pose",
+  "steps": 145,
+  "expected": 145,
+  "done": false
+}

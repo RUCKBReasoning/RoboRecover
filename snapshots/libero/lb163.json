@@ -1,0 +1,9 @@
+{
+  "index": 163,
+  "id": "ea45d25c9a66_libero_spatial_pick_the_akita_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_20260504_172132",
+  "task": "pick up the black bowl on the wooden cabinet and place it on the plate",
+  "error": "Scene Change",
+  "steps": 609,
+  "expected": 609,
+  "done": false
+}

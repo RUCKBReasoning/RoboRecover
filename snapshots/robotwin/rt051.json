@@ -1,0 +1,18 @@
+{
+  "index": 51,
+  "id": "91d553f625fa_place_a2b_left_demo_clean_seed2010_ep7_step25_20260701_134844",
+  "task": "place_a2b_left",
+  "instruction": "Set the hand-size bright blue stapler to the left of the medium bread loaf with soft crust",
+  "seed": 2010,
+  "mode": "ee",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 26,
+  "expected": 26,
+  "done": false,
+  "objects": [
+    "048_stapler",
+    "075_bread"
+  ],
+  "joint_plan": true
+}

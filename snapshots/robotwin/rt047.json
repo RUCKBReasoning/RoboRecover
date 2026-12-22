@@ -1,0 +1,15 @@
+{
+  "index": 47,
+  "id": "1e6bd7e2bc1a_open_microwave_demo_clean_seed2022_ep18_step62_20260701_132524",
+  "task": "open_microwave",
+  "instruction": "Open the gray and yellow rectangular microwave using the left arm.",
+  "seed": 2022,
+  "mode": "ee",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 63,
+  "expected": 63,
+  "done": false,
+  "objects": [],
+  "joint_plan": true
+}

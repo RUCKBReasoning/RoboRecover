@@ -1,0 +1,9 @@
+{
+  "index": 186,
+  "id": "e61aebcbcdac_rollout_open_the_middle_drawer_of_the_cabinet_failure_ep46_step65_20260426_075054",
+  "task": "open the middle drawer of the cabinet",
+  "error": "Wrong Target",
+  "steps": 66,
+  "expected": 66,
+  "done": false
+}

@@ -1,0 +1,16 @@
+{
+  "index": 95,
+  "id": "8928c98d8197_hanging_mug_demo_clean_seed100016_ep15_step75_20260710_134959",
+  "task": "hanging_mug",
+  "instruction": "Grab the medium-sized white mug, turn it, set it on the table, then hang it on the medium-sized rack.",
+  "seed": 100016,
+  "mode": "qpos",
+  "error": "Stage Rollback",
+  "stage": "Approach",
+  "steps": 76,
+  "expected": 76,
+  "done": false,
+  "objects": [
+    "039_mug"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "index": 30,
+  "id": "a2313af76d3c_click_bell_demo_clean_seed100028_ep28_step172_20260616_182836",
+  "task": "click_bell",
+  "instruction": "Direct the left arm to click the smooth metal bell's top.",
+  "seed": 100028,
+  "mode": "qpos",
+  "error": "Wrong Pose",
+  "stage": "Approach",
+  "steps": 173,
+  "expected": 173,
+  "done": false,
+  "objects": []
+}

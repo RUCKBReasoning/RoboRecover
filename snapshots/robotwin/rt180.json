@@ -1,0 +1,18 @@
+{
+  "index": 180,
+  "id": "5d3b9d8328aa_blocks_ranking_rgb_demo_clean_seed47_ep47_step100_20260708_170745",
+  "task": "blocks_ranking_rgb",
+  "instruction": "Place red block, green block, and blue block sequentially in a row, starting with red block.",
+  "seed": 47,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Place",
+  "steps": 101,
+  "expected": 101,
+  "done": false,
+  "objects": [
+    "box",
+    "box",
+    "box"
+  ]
+}

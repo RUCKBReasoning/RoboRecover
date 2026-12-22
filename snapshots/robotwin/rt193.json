@@ -1,0 +1,18 @@
+{
+  "index": 193,
+  "id": "27260aa56c53_place_a2b_right_demo_clean_seed2032_ep30_step90_20260708_005910",
+  "task": "place_a2b_right",
+  "instruction": "place a2b right",
+  "seed": 2032,
+  "mode": "ee",
+  "error": "Wrong Target",
+  "stage": "Place",
+  "steps": 91,
+  "expected": 91,
+  "done": false,
+  "objects": [
+    "081_playingcards",
+    "075_bread"
+  ],
+  "joint_plan": true
+}

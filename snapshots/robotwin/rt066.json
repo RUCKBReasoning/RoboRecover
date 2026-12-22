@@ -1,0 +1,14 @@
+{
+  "index": 66,
+  "id": "8713dc1d896e_turn_switch_demo_clean_seed100004_ep3_step65_20260711_122529",
+  "task": "turn_switch",
+  "instruction": "Click the smooth black switch with the left arm",
+  "seed": 100004,
+  "mode": "qpos",
+  "error": "Wrong Target",
+  "stage": "Approach",
+  "steps": 66,
+  "expected": 66,
+  "done": false,
+  "objects": []
+}

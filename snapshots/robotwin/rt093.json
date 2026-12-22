@@ -1,0 +1,18 @@
+{
+  "index": 93,
+  "id": "f3ca4bc7ddb6_put_bottles_dustbin_demo_clean_seed100010_ep8_step340_20260711_113329",
+  "task": "put_bottles_dustbin",
+  "instruction": "Move the plastic bottle with two distinct parts, the plastic bottle, and the plastic bottle with ridges near bottom into the simple black garbage bin on the left of the table.",
+  "seed": 100010,
+  "mode": "qpos",
+  "error": "Stage Rollback",
+  "stage": "Approach",
+  "steps": 341,
+  "expected": 341,
+  "done": false,
+  "objects": [
+    "114_bottle",
+    "114_bottle",
+    "114_bottle"
+  ]
+}

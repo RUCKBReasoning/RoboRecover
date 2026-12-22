@@ -1,0 +1,9 @@
+{
+  "index": 198,
+  "id": "f458df4ca696_rollout_task3_open_the_top_drawer_and_put_the_bowl_inside_failure_ep0_step146_20260408_125524",
+  "task": "open the top drawer and put the bowl inside",
+  "error": "Stage Rollback",
+  "steps": 147,
+  "expected": 147,
+  "done": false
+}
